@@ -31,7 +31,11 @@
 
 *GATE: Must pass before Phase 0 research. Re-check after Phase 1 design.*
 
-[Gates determined based on constitution file]
+- **Component-Based Architecture**: Does the proposed structure break down features into reusable components?
+- **Separation of Concerns**: Is there a clear separation between UI, logic, and data fetching?
+- **Performance by Default**: Does the plan account for Next.js performance best practices (e.g., Image component, SSG/ISR)?
+- **Test-Driven Development**: Are tests included in the plan for all new features?
+- **Consistent Styling**: Does the plan adhere to using Tailwind CSS for styling?
 
 ## Project Structure
 

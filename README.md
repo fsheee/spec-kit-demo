@@ -37,6 +37,12 @@ Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/bui
 
 ## Code Quality
 
-This project is committed to writing clean and modular code. We follow the principles outlined in our project constitution, which can be found in `.specify/memory/constitution.md`.
+This project is committed to writing clean and modular code. We follow the principles outlined in our project constitution, which can be found in `.specify/memory/constitution.md`. The core principles include:
+
+- **Component-Based Architecture**
+- **Separation of Concerns**
+- **Performance by Default**
+- **Test-Driven Development (TDD)**
+- **Consistent Styling with Tailwind CSS**
 
 To enforce these principles, we use checklists that are automatically generated and checked during the development process. These checklists ensure that our code meets the highest standards of quality, readability, and maintainability.
